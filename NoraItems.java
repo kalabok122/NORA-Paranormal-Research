@@ -15,6 +15,7 @@ public final class NoraItems {
     public static final Item FIELD_CAMERA = register("field_camera", new FieldCameraItem(new Item.Settings().maxCount(1)));
     public static final Item EMF_DETECTOR = register("emf_detector", new ParanormalDetectorItem(new Item.Settings().maxCount(1)));
     public static final Item SPIRIT_RECORDER = register("spirit_recorder", new SpiritRecorderItem(new Item.Settings().maxCount(1)));
+    public static final Item FREQUENCY_RECEIVER = register("frequency_receiver", new FrequencyReceiverItem(new Item.Settings().maxCount(1)));
 
     private NoraItems() {}
     private static Item register(String name, Item item) {

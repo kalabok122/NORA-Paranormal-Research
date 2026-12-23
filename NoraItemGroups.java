@@ -24,6 +24,7 @@ public final class NoraItemGroups {
                 entries.add(NoraItems.FIELD_CAMERA);
                 entries.add(NoraItems.EMF_DETECTOR);
                 entries.add(NoraItems.SPIRIT_RECORDER);
+                entries.add(NoraItems.FREQUENCY_RECEIVER);
             }).build()
     );
 

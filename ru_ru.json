@@ -4,6 +4,7 @@
   "item.nora.binoculars": "Бинокль",
   "item.nora.field_camera": "Полевой фотоаппарат",
   "item.nora.emf_detector": "ЭМП-детектор",
-  "item.nora.spirit_recorder": "Аудиорегистратор духов",
-  "itemGroup.nora.equipment": "N.O.R.A. — Снаряжение"
+  "item.nora.spirit_recorder": "Полевой аудиорегистратор",
+  "itemGroup.nora.equipment": "N.O.R.A. — Снаряжение",
+  "item.nora.frequency_receiver": "Приёмник аномальных частот"
 }
