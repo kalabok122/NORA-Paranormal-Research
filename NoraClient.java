@@ -17,6 +17,10 @@ public class NoraClient implements ClientModInitializer {
                 MinecraftClient.getInstance().setScreen(new JournalScreen());
                 return TypedActionResult.success(stack);
             }
+            if (world.isClient && stack.isOf(NoraItems.FIELD_CAMERA)) {
+                MinecraftClient.getInstance().setScreen(new CameraScreen());
+                return TypedActionResult.success(stack);
+            }
             return TypedActionResult.pass(stack);
         });
     }

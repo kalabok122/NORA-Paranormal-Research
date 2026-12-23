@@ -1,0 +1,22 @@
+{
+  "pattern": [
+    " IQ",
+    "IRI",
+    " II"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "nora:spirit_recorder"
+  },
+  "type": "minecraft:crafting_shaped"
+}

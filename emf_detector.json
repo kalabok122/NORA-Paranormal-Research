@@ -1,0 +1,19 @@
+{
+  "pattern": [
+    " RR",
+    "IRI",
+    " R "
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "nora:emf_detector"
+  },
+  "type": "minecraft:crafting_shaped"
+}

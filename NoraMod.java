@@ -1,6 +1,7 @@
 package dev.nora;
 
 import dev.nora.item.NoraItems;
+import dev.nora.item.NoraItemGroups;
 import dev.nora.horror.ParanormalEvents;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
@@ -12,6 +13,7 @@ public class NoraMod implements ModInitializer {
     public static final String MOD_ID = "nora";
     @Override public void onInitialize() {
         NoraItems.register();
+        NoraItemGroups.register();
         ParanormalEvents.register();
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) ->
             dispatcher.register(CommandManager.literal("nora").then(CommandManager.literal("помощь").executes(context -> {

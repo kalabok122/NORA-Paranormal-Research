@@ -1,1 +1,9 @@
-{"item.nora.field_radio":"Полевое радио N.O.R.A.","item.nora.field_journal":"Полевой журнал исследователя"}
+{
+  "item.nora.field_radio": "Полевое радио N.O.R.A.",
+  "item.nora.field_journal": "Полевой журнал исследователя",
+  "item.nora.binoculars": "Бинокль",
+  "item.nora.field_camera": "Полевой фотоаппарат",
+  "item.nora.emf_detector": "ЭМП-детектор",
+  "item.nora.spirit_recorder": "Аудиорегистратор духов",
+  "itemGroup.nora.equipment": "N.O.R.A. — Снаряжение"
+}

@@ -1,1 +1,9 @@
-{"item.nora.field_radio":"N.O.R.A. Field Radio","item.nora.field_journal":"Researcher's Field Journal"}
+{
+  "item.nora.field_radio": "N.O.R.A. Field Radio",
+  "item.nora.field_journal": "Researcher's Field Journal",
+  "item.nora.binoculars": "Field Binoculars",
+  "item.nora.field_camera": "Field Camera",
+  "item.nora.emf_detector": "EMF Detector",
+  "item.nora.spirit_recorder": "Spirit Audio Recorder",
+  "itemGroup.nora.equipment": "N.O.R.A. Equipment"
+}

@@ -1,0 +1,19 @@
+{
+  "pattern": [
+    "I I",
+    " G ",
+    "I I"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    }
+  },
+  "result": {
+    "item": "nora:binoculars"
+  },
+  "type": "minecraft:crafting_shaped"
+}

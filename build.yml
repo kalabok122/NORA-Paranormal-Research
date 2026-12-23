@@ -20,7 +20,7 @@ jobs:
       - run: gradle build --no-daemon
       - uses: actions/upload-artifact@v4
         with:
-          name: NORA-Paranormal-Research-0.4
+          name: NORA-Paranormal-Research-0.5
           path: |
             build/libs/*.jar
             !build/libs/*-sources.jar
