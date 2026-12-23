@@ -2,15 +2,12 @@
   "schemaVersion": 1,
   "id": "nora",
   "version": "${version}",
-  "name": "N.O.R.A. - Paranormal Research",
-  "description": "A paranormal research survival expansion for Minecraft.",
+  "name": "N.O.R.A. — Paranormal Research",
+  "description": "Хоррор-выживание с исследовательскими заданиями и паранормальными явлениями.",
   "authors": ["N.O.R.A. Project"],
-  "contact": {},
   "license": "MIT",
   "environment": "*",
-  "entrypoints": {
-    "main": ["dev.nora.NoraMod"]
-  },
+  "entrypoints": { "main": ["dev.nora.NoraMod"] },
   "depends": {
     "fabricloader": ">=0.15.0",
     "minecraft": "~1.20.1",
