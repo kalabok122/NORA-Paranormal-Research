@@ -1,8 +1,9 @@
 package dev.nora;
+
 import dev.nora.item.NoraItems;
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
+import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.minecraft.server.command.CommandManager;
 import net.minecraft.text.Text;
 
@@ -12,7 +13,7 @@ public class NoraMod implements ModInitializer {
         NoraItems.register();
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) ->
             dispatcher.register(CommandManager.literal("nora").then(CommandManager.literal("помощь").executes(context -> {
-                context.getSource().sendFeedback(() -> Text.literal("§2[N.O.R.A.] §fВозьмите полевой журнал и нажмите ПКМ, чтобы проверить задание."), false);
+                context.getSource().sendFeedback(() -> Text.literal("§2[N.O.R.A.] §fОткройте полевой журнал, чтобы выбрать задание и включить его отслеживание."), false);
                 return 1;
             })))
         );

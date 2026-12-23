@@ -4,10 +4,19 @@
   "version": "${version}",
   "name": "N.O.R.A. — Paranormal Research",
   "description": "Хоррор-выживание с исследовательскими заданиями и паранормальными явлениями.",
-  "authors": ["N.O.R.A. Project"],
+  "authors": [
+    "N.O.R.A. Project"
+  ],
   "license": "MIT",
   "environment": "*",
-  "entrypoints": { "main": ["dev.nora.NoraMod"] },
+  "entrypoints": {
+    "main": [
+      "dev.nora.NoraMod"
+    ],
+    "client": [
+      "dev.nora.client.NoraClient"
+    ]
+  },
   "depends": {
     "fabricloader": ">=0.15.0",
     "minecraft": "~1.20.1",
