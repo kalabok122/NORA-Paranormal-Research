@@ -4,6 +4,10 @@ import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.widget.ButtonWidget;
 import net.minecraft.text.Text;
+import dev.nora.NoraPackets;
+import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
+import net.minecraft.network.PacketByteBuf;
+import net.minecraft.network.PacketByteBufs;
 
 public class JournalScreen extends Screen {
     private int panelLeft, panelTop, panelWidth, panelHeight;
@@ -33,8 +37,12 @@ public class JournalScreen extends Screen {
         if (client != null && client.player != null && !JournalState.allCompleted()) {
             JournalState.Task task = JournalState.TASKS[JournalState.getTrackedTask()];
             boolean ready = JournalState.isReadyToClose(client.player.getInventory(), task);
-            addDrawableChild(ButtonWidget.builder(Text.literal(ready ? "Закрыть задание" : "Ещё не выполнено"), button -> {
-                if (ready && JournalState.closeTrackedTask() && client != null) client.setScreen(new JournalScreen());
+            addDrawableChild(ButtonWidget.builder(Text.literal(ready ? "Сдать задание" : "Ещё не выполнено"), button -> {
+                if (ready && client != null) {
+                    int completedTask = JournalState.getTrackedTask();
+                    ClientPlayNetworking.send(NoraPackets.ACTION, PacketByteBufs.create().writeVarInt(0).writeVarInt(completedTask));
+                    if (JournalState.closeTrackedTask()) client.setScreen(new JournalScreen());
+                }
             }).dimensions(panelLeft + panelWidth - 190, buttonY, 126, 20).build());
         }
         addDrawableChild(ButtonWidget.builder(Text.literal("Выход"), button -> close())
@@ -74,6 +82,8 @@ public class JournalScreen extends Screen {
             boolean ready = progress >= task.requiredCount();
             context.drawText(textRenderer, ready ? "ГОТОВО К ЗАКРЫТИЮ" : "ВЫПОЛНЕНИЕ", barX, barY + 17, ready ? 0xFF9DE18D : 0xFFB7C5B5, false);
             drawWrapped(context, "Подсказка: " + task.hint(), barX, barY + 37, barWidth, 0xFF89998A);
+            String reward = "Награда: " + (JournalState.getTrackedTask() == 0 ? "4 фотоплёнки" : JournalState.getTrackedTask() == 1 ? "3 железных слитка" : "2 золотых слитка");
+            context.drawText(textRenderer, reward, barX, barY + 62, 0xFFE3C77A, false);
             context.drawText(textRenderer, "Выполнено: " + completedCount() + "/" + JournalState.TASKS.length, textX, panelTop + panelHeight - 51, 0xFF9BAA9A, false);
         }
         context.drawText(textRenderer, "Выберите поручение слева. Выполненное можно закрыть кнопкой ниже.", panelLeft + 12, panelTop + panelHeight - 17, 0xFF788879, false);

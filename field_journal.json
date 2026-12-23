@@ -1,4 +1,23 @@
 {
-  "parent": "minecraft:item/generated",
-  "textures": { "layer0": "nora:item/field_journal" }
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " L ",
+    "PBP",
+    " L "
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "B": {
+      "item": "minecraft:book"
+    }
+  },
+  "result": {
+    "item": "nora:field_journal",
+    "count": 1
+  }
 }

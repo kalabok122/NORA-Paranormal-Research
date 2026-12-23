@@ -6,5 +6,6 @@
   "item.nora.emf_detector": "ЭМП-детектор",
   "item.nora.spirit_recorder": "Полевой аудиорегистратор",
   "itemGroup.nora.equipment": "N.O.R.A. — Снаряжение",
-  "item.nora.frequency_receiver": "Приёмник аномальных частот"
+  "item.nora.frequency_receiver": "Приёмник аномальных частот",
+  "item.nora.camera_film": "Фотоплёнка N.O.R.A."
 }

@@ -13,6 +13,7 @@ public class NoraMod implements ModInitializer {
     public static final String MOD_ID = "nora";
     @Override public void onInitialize() {
         NoraItems.register();
+        NoraPackets.register();
         NoraItemGroups.register();
         ParanormalEvents.register();
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) ->

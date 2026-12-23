@@ -10,6 +10,7 @@ import net.minecraft.client.gui.DrawContext;
 
 public class NoraClient implements ClientModInitializer {
     @Override public void onInitializeClient() {
+        JournalState.load();
         HudRenderCallback.EVENT.register((DrawContext context, float tickDelta) -> renderTrackedTask(context));
         UseItemCallback.EVENT.register((player, world, hand) -> {
             var stack = player.getStackInHand(hand);
